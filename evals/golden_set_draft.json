@@ -1,0 +1,198 @@
+[
+  {
+    "question": "Why should the puck be brewed immediately after locking in, according to the passage?",
+    "ground_truth": "The puck should be brewed immediately because if it sits against the hot group head, it starts drying and cooking at the surface. This can distort the first seconds of extraction.",
+    "source_chunk": "child-040",
+    "relevant_evidence_ids": [
+      "sec-11"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What happens during the washed process, and how does it affect the coffee’s flavor?",
+    "ground_truth": "In the washed process, the fruit skin and pulp are removed mechanically, and the sticky mucilage layer is broken down by fermentation in water tanks for roughly 12–36 hours. The beans are then washed clean and dried. Washed coffees taste clean, bright, and transparent, with acidity clearly defined.",
+    "source_chunk": "child-007",
+    "relevant_evidence_ids": [
+      "sec-03"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What factors are highlighted in the passage for selecting beans, and what does the section title suggest about them?",
+    "ground_truth": "The passage highlights species, origin, and altitude as the factors for selecting beans. The section title suggests that these three characteristics are important considerations when choosing beans.",
+    "source_chunk": "child-001",
+    "relevant_evidence_ids": [
+      "sec-02"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What does a steam wand do to milk, and why does whole milk produce a different kind of foam than skim milk?",
+    "ground_truth": "A steam wand heats the milk, injects air to create foam, and circulates the milk into a vortex that breaks large bubbles into microfoam. Whole milk produces dense, sweet, velvety microfoam because its fat carries flavor and creates creaminess, while its proteins stabilize bubble walls. Skim milk, with less fat, foams into stiff, dry, airy froth instead.",
+    "source_chunk": "child-047",
+    "relevant_evidence_ids": [
+      "sec-13"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "At what approximate drop temperature and with what appearance does a medium-dark roast occur, and what are its dominant flavors?",
+    "ground_truth": "A medium-dark roast occurs at approximately 220–229°C, near second crack. It has a slight oil sheen. Its dominant flavors are bittersweet, spice, and reduced acidity.",
+    "source_chunk": "child-017",
+    "relevant_evidence_ids": [
+      "sec-05"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What happens during the development phase after first crack, and what occurs at second crack?",
+    "ground_truth": "After first crack, the process enters the development phase, where the roaster trades acidity for sweetness and body. At about 224°C (435°F), second crack occurs as a quieter, faster crackling caused by the bean’s cellulose structure fracturing, and oils begin migrating to the surface.",
+    "source_chunk": "child-015",
+    "relevant_evidence_ids": [
+      "sec-05"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "At what bean temperature does first crack occur in coffee roasting, and what happens during it?",
+    "ground_truth": "First crack occurs at a bean temperature of about 196°C (385°F). At that point, internal steam pressure fractures the bean, producing an audible popping sound like popcorn.",
+    "source_chunk": "child-014",
+    "relevant_evidence_ids": [
+      "sec-05"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What are the main differences between the natural process and the honey process in coffee drying and flavor?",
+    "ground_truth": "In the natural process, the whole cherry is dried intact for three to six weeks, and the dried fruit is hulled off afterward. The bean absorbs sugars and fermentation products from the fruit throughout drying, producing a heavy body and intense fruit flavors, but it also carries a risk of over-fermented, boozy, or rotten defects if drying is uneven. In the honey process, the skin is removed but some or all of the mucilage is left on during drying, resulting in a coffee that is sweet, rounded, and moderately fruity.",
+    "source_chunk": "child-008",
+    "relevant_evidence_ids": [
+      "sec-03"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What does the passage recommend doing before changing a recipe, and how should changes be made afterward?",
+    "ground_truth": "The passage recommends working through the troubleshooting table before changing a recipe. It also says to change only one variable at a time, then taste again.",
+    "source_chunk": "child-052",
+    "relevant_evidence_ids": [
+      "sec-14"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What are the main differences between a blend and a single-origin coffee according to the passage?",
+    "ground_truth": "A blend is usually the safer espresso choice and is noted for milk compatibility. A single-origin coffee showcases one place and one harvest, offering more distinctive character and clarity, but it is less forgiving and changes from lot to lot.",
+    "source_chunk": "child-006",
+    "relevant_evidence_ids": [
+      "sec-02"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What do the filter and immersion methods in the passage all target, and how do they differ from one another?",
+    "ground_truth": "They all target the same extraction window, which is 18–22% yield. They differ in how water and coffee meet: through percolation through a bed, full immersion, or pressure, and this leads to differences in grind, ratio, and time.",
+    "source_chunk": "child-043",
+    "relevant_evidence_ids": [
+      "sec-12"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What is the standard starting beverage yield and shot time for a double espresso shot described in the passage?",
+    "ground_truth": "The standard starting beverage yield for a double shot is 36–40 g, which is described as a 1:2 ratio. The standard shot time is 25–30 seconds from pump start.",
+    "source_chunk": "child-034",
+    "relevant_evidence_ids": [
+      "sec-10"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What four facts are worth checking on a coffee bag when you buy beans?",
+    "ground_truth": "The four facts worth checking on the bag are the roast date, not a best-before date, the origin and altitude, the processing method, and the variety if it is listed. These details help you learn more about the coffee before buying it.",
+    "source_chunk": "child-005",
+    "relevant_evidence_ids": [
+      "sec-02"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What should you do when changing the grind, and why might a new bag of coffee require adjustment even if the previous setting was correct?",
+    "ground_truth": "When changing the grind, you should make small adjustments and purge a few grams of old grounds after each change so retained coffee does not contaminate the next shot. A new bag may need to be dialed in again even if the previous setting was perfect for the last one.",
+    "source_chunk": "child-037",
+    "relevant_evidence_ids": [
+      "sec-10"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "What does alkalinity do in coffee, and what happens if there is too much or too little of it?",
+    "ground_truth": "Alkalinity, mostly bicarbonate, acts as a buffer that neutralizes acids in coffee. If there is too much alkalinity, it can flatten a bright coffee into chalky dullness. If there is too little, the acidity can come through sharp and aggressive.",
+    "source_chunk": "child-027",
+    "relevant_evidence_ids": [
+      "sec-08"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "Which coffee species grows best at high altitude and is favored in specialty coffee because of its higher levels of sugars and lipids?",
+    "ground_truth": "Arabica (*Coffea arabica*) grows best at high altitude, roughly 600–2,000+ meters above sea level. It has relatively high levels of sugars and lipids, which are the raw material for sweetness and aroma, and this is why arabica dominates specialty coffee.",
+    "source_chunk": "child-002",
+    "relevant_evidence_ids": [
+      "sec-02"
+    ],
+    "type": "focused"
+  },
+  {
+    "question": "According to the two passages, what should you do when trying to dial in coffee if you want to understand cause and effect, and what should you use as the starting point before changing a recipe?",
+    "ground_truth": "You should change only one variable at a time and write down what you changed, then taste again so cause and effect do not get blurred together. Before changing a recipe, diagnosis should start from taste, since defects in the cup point to a small set of causes.",
+    "source_chunk": [
+      "child-033",
+      "child-052"
+    ],
+    "relevant_evidence_ids": [
+      "sec-09",
+      "sec-14"
+    ],
+    "type": "multi-hop"
+  },
+  {
+    "question": "If you wanted to make a latte using a thicker, denser espresso shot that is pulled with a ratio of about 1:1 to 1:1.5 and helps reduce channeling before brewing, which espresso style would you choose, and what milk should you use if you want the most forgiving plant milk for steaming?",
+    "ground_truth": "You would choose a ristretto, because it is pulled at about 1:1 to 1:1.5 and is described as sweeter and denser, with optional pre-infusion helping reduce channeling. For the milk, oat milk would be the best choice because it is the most forgiving plant milk and foams closest to dairy.",
+    "source_chunk": [
+      "child-035",
+      "child-051"
+    ],
+    "relevant_evidence_ids": [
+      "sec-10",
+      "sec-13"
+    ],
+    "type": "multi-hop"
+  },
+  {
+    "question": "If a roaster wants a balanced development time ratio of roughly 20–25% and then wants to brew the coffee using a method whose target particle size is about 500–800 micrometers, which brew method is it, and what does the particle-size comparison say that grind should resemble?",
+    "ground_truth": "The brew method is pour-over (V60). Its target particle size is about 500–800 micrometers, which the passage compares to coarse sand. A balanced roast would aim for a development time ratio of roughly 20–25%.",
+    "source_chunk": [
+      "child-016",
+      "child-022"
+    ],
+    "relevant_evidence_ids": [
+      "sec-05",
+      "sec-07"
+    ],
+    "type": "multi-hop"
+  },
+  {
+    "question": "If you are brewing coffee with water that is too hard and tastes muddy, and you want to dial in the shot for a light roast so it extracts properly, what water treatment should you use and what temperature range should you aim for?",
+    "ground_truth": "Use reverse-osmosis water with minerals added back, or another water source with moderate mineralization, because very hard water tastes muddy and heavy and can also cause limescale buildup. For a light roast, aim for about 94–96°C, since light roasts usually need that temperature range to extract fully.",
+    "source_chunk": [
+      "child-028",
+      "child-036"
+    ],
+    "relevant_evidence_ids": [
+      "sec-08",
+      "sec-10"
+    ],
+    "type": "multi-hop"
+  }
+]

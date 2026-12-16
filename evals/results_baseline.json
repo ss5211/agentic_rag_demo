@@ -1,0 +1,14 @@
+{
+  "naive_dense": {
+    "faithfulness": 0.976,
+    "context_recall": 0.983,
+    "factual_correctness": 0.783,
+    "avg_latency_s": 2.02
+  },
+  "hybrid": {
+    "faithfulness": 0.973,
+    "context_recall": 1.0,
+    "factual_correctness": 0.816,
+    "avg_latency_s": 2.27
+  }
+}

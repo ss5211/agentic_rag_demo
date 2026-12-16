@@ -1,0 +1,16 @@
+{
+    "version": 1,
+    "dependencies": ["."],
+    "env": ".env",
+    "python_version": "3.14",
+    "graphs": {
+      "rag_agent": "app.graphs.rag_agent:graph"
+    },
+    "assistants": {
+      "agent": {
+        "graph_id": "rag_agent",
+        "name": "Agentic RAG Demo",
+        "description": "Coffee-brewing agentic RAG: hybrid retrieval (dense + BM25 -> RRF) with Cohere rerank, checkpointer memory, exposed via LangGraph server."
+      }
+    }
+  }
